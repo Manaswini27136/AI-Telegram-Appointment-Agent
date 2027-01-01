@@ -6,7 +6,7 @@ An AI-powered Telegram Appointment Agent developed using n8n to automate appoint
 
 ## Workflow Architecture
 
-![Telegram Appointment Agent](images/Telegram-Appointment-Agent.jpeg)
+![Telegram Appointment Agent](Telegram-Appointment-Agent.jpeg)
 
 ## Technologies Used
 
